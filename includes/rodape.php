@@ -179,22 +179,6 @@
     </div>
 </div>
 
-<script type="text/javascript" src="https://www.google.com/recaptcha/api.js"></script>
-<script src="https://www.df.gov.br/wp-conteudo/themes/templategdf/js/templategdf.js" type="text/javascript"></script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LLHR60LBYB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LLHR60LBYB');
-</script>
-<script type="text/javascript">
-  try {function adGdfSI(){var a=localStorage.getItem("adGdf");if(null==a){var d=_random(32);
-  localStorage.setItem("adGdf",d)}return a||d}var adGdfKey="de45d1e-w1C6Psp-xex5wji-e93k30",
-  adGdfUsr=adGdfSI();iniciarPropaganda(adGdfKey),document.getElementById("adGdf-ImgRetangular").
-  onclick=function(){var a=this.getAttribute("data-id");informarAcao(dataAdGdf[0]['co_propaganda'],"click");};} catch (e) {}
-</script>
 <div vw="" class="enabled" style="left: initial; right: 0px; top: 50%; bottom: initial; transform: translateY(calc(-50% - 10px));">
         <div vw-access-button="" class="active" style=""><img class="vp-access-button" data-src="assets/access_icon.svg" alt="Conteúdo acessível em Libras usando o VLibras Widget com opções dos Avatares Ícaro, Hosana ou Guga." src="https://vlibras.gov.br/app//assets/access_icon.svg">
 <img class="vp-pop-up" data-src="assets/access_popup.jpg" alt="Conteúdo acessível em Libras usando o VLibras Widget com opções dos Avatares Ícaro, Hosana ou Guga." src="https://vlibras.gov.br/app//assets/access_popup.jpg">
@@ -224,6 +208,10 @@
 <script>
     new window.VLibras.Widget('https://vlibras.gov.br/app');
 </script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="<?php echo PATH?>assets/js/script.js"></script>
 
 </body>
 </html>

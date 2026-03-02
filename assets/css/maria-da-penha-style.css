@@ -1,0 +1,63 @@
+.maria-wrapper{
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+/* BOTÃO */
+.maria-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centralizado quando fechado */
+    background: #D94B75;
+    height: 3.75rem;          /* 60px */
+    width: 3.75rem;           /* 60px */
+    border-radius: 0 50rem 50rem 0;
+    text-decoration: none;
+    transition: width 0.4s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    overflow: hidden; /* pode manter agora sem problema */
+}
+
+/* ÍCONE */
+.maria-icon{
+    width: 2.8rem;           /* ~45px */
+    height: 2.8rem;
+    min-width: 2.8rem;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TEXTO */
+.maria-text{
+    white-space: nowrap;
+    color: white;
+    font-weight: bold;
+
+    
+    /* técnica profissional para não interferir no layout */
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* BOTÃO ATIVO (ABERTO) */
+.maria-btn.active{
+    width: 17rem;             /* tamanho expandido */
+    justify-content: flex-start;
+    padding-left: 0.5rem;
+}
+
+/* TEXTO VISÍVEL */
+.maria-btn.active .maria-text{
+    max-width: 200px;
+    opacity: 1;
+    margin-left: 1rem;
+    margin-right: 0.8rem;
+}
