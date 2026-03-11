@@ -15,6 +15,50 @@ header, nav, main, footer {
   width: 100%;
 }
 
+.btn-logo-gdf{
+  width: 100%;
+}
+
+.dia-semana{
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #87878B;
+}
+
+.data-completa{
+  font-size: 1rem;
+  font-weight: 300;
+  color: #87878B;
+}
+
+.titulo{
+  font-size: 1.4rem;
+  letter-spacing: -0.08rem ;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: 4%;
+  margin-bottom: 0;
+  color: #0062AE;
+}
+
+.tempo{
+  display:flex;
+  align-items:center;
+  font-size: 2rem;
+  color:#8a8f98;
+  padding: 0;
+}
+
+.tempo img{
+ width: 10%;
+}
+
+.sub-titulo{
+  font-size: 1.2rem;
+  color: #999BA8;
+  font-weight: 500;
+}
+
 /* 4) Mobile first: tudo uma coluna */
 @media (min-width: 768px) {
   .navbar {
@@ -23,4 +67,65 @@ header, nav, main, footer {
   .navbar a {
     padding: 0.75rem 1.25rem;
   }
+}
+
+.bloco-cinza{
+  background-color: #EEEDEA;
+}
+
+.bloco-branco{
+  background-color: #EEEDEA;
+}
+
+.texto-principal{
+  text-align: justify;
+  text-transform: inherit;
+  font-size: 1.4rem;;
+  color: #585C67;
+  letter-spacing: -0.01rem;
+  filter: drop-shadow(0px 6px 16px rgba(0,0,0,0.20));
+}
+
+.texto-principal::first-letter{
+  text-transform: uppercase;
+  margin-left: 2%;
+}
+
+.acesseaqui{
+  font-size: 1.3rem;
+
+}
+
+.titulo-explicativo{
+  text-align: center;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #63697B;
+}
+
+.texto-explicativo{
+  text-align: start;
+  font-size: 1.2rem;;
+  color: #a9a9ac;
+  letter-spacing: -0.02rem;
+  filter: drop-shadow(0px 6px 16px rgba(0,0,0,0.20));
+}
+
+.texto-secundario{
+  color: #63697B;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.barra{
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0px 0px 22px rgba(0,0,0,0.20);
+}
+
+.texto-barra{
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #63697B;
 }

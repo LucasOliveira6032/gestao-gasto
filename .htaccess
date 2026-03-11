@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+
+ # Neste aquivo definimos as rotas da barra de navegação,
+ # Quando o usuário digita um link, através dele, o 
+ # o sistema percorre toda a estrutura de arquivos para
+ # chegar ao arquivo solicitado. 
+    
+  #Bloquear listagem
+  Options -Indexes
+
+  RewriteEngine on
+
+  DefaultLanguage pt-BR
+  AddDefaultCharset UTF-8
+
+  RewriteCond %{SCRIPT_FILENAME} !-d
+  RewriteCond %{SCRIPT_FILENAME} !-f
+
+  #PAGES**********************************************************************************
+
+
+
+  # =============================== Inicio ================================================
+     RewriteRule ^inicio?$ index.php [L,QSA]
+  # =============================== Inicio ================================================
+  # =============================== Graficos ================================================
+     RewriteRule ^gastos?$ pages/graficos.php [L,QSA]
+  # =============================== Graficos ================================================
+
+</IfModule>

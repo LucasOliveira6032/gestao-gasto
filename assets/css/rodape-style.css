@@ -1,0 +1,87 @@
+.ante-rodape {
+    background-color: #ffffff; /* cinza claro igual da imagem */
+    text-align: center;
+    padding: 20px 0px;
+    border-top: 2px solid #dfdfdf; /* linha azul */
+    border-bottom: 4px solid #2f5e8f; /* linha azul */
+  filter: drop-shadow(0px -6px 16px rgba(0,0,0,0.20));
+}
+
+.ante-rodape a {
+    display: block;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.ante-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* Fundo geral do rodapé mobile */
+.rodape-mobile {
+    background-color: #45b97c; /* verde aproximado */
+    color: #fff;
+    padding: 40px 20px 30px;
+}
+
+/* Remove estilos padrão de margem */
+.rodape-mobile h4,
+.rodape-mobile h5 {
+    margin: 0;
+}
+
+/* Links */
+.rodape-mobile a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Títulos principais */
+.rodape-mobile h4 {
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* Subitens (Cidadão, Negócios etc) */
+.rodape-mobile h5 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+/* Espaço maior antes da parte institucional */
+.rodape-mobile h2 {
+    margin-top: 50px; /* AQUI está o segredo */
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.rodape-mobile h3 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Ícones */
+.icones-rodape {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.icones-rodape a {
+    width: 45px;
+    height: 45px;
+    background: #1B7F4B;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

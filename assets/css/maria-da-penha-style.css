@@ -12,8 +12,9 @@
     align-items: center;
     justify-content: center; /* centralizado quando fechado */
     background: #D94B75;
-    height: 3.75rem;          /* 60px */
-    width: 3.75rem;           /* 60px */
+    height: 60px;          /* 3.75 */
+    width: 60px;         /* 3.75 */
+    max-width: 3.75rem;
     border-radius: 0 50rem 50rem 0;
     text-decoration: none;
     transition: width 0.4s ease;
@@ -23,14 +24,20 @@
 
 /* ÍCONE */
 .maria-icon{
-    width: 2.8rem;           /* ~45px */
-    height: 2.8rem;
+    width: 45px;      /* 2.8rem */
+    height: 45px;     /* 2.8rem */
     min-width: 2.8rem;
+    min-height: 2.8rem;
+    flex-shrink: 0;
     background: white;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.maria-icon img{
+    width: 45px;
+    height: auto;
 }
 
 /* TEXTO */

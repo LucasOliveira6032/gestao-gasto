@@ -12,8 +12,9 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
     <link rel="stylesheet" href="<?php echo PATH?>assets/css/menu-style.css">
     <link rel="stylesheet" href="<?php echo PATH?>assets/css/maria-da-penha-style.css">
-
+    <link rel="stylesheet" href="<?php echo PATH?>assets/css/rodape-style.css">
     <link rel="stylesheet" href="<?php echo PATH?>assets/css/style-global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
 
     <title>Transparencia e Gestão</title>
 </head>
